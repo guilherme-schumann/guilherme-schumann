@@ -1,29 +1,25 @@
-<img src="./assets/gs-product-engineer.png" width="100%" alt="Guilherme Schumann — Product Engineer. Payments, integrations and web products.">
+<p align="center"><strong>English</strong> &nbsp;·&nbsp; <a href="./README.pt-BR.md">Português do Brasil</a></p>
 
-I’m a **Product Engineer at B2ML Sistemas**, working with a fintech on a payment gateway for Latin America. I turn business rules into specifications, interface flows, public integration guides and test scenarios.
+<p align="center">
+  <img src="./assets/header.svg" width="840" alt="Guilherme Schumann — Product Engineer. I solve business problems with code and AI.">
+</p>
 
-I also build web applications and REST APIs for freelance clients. My background in product design and requirements analysis shapes how I approach engineering.
+<p align="center">
+  I work on a payment gateway for Latin America, from product specs to integration docs and sprint testing.<br>
+  I build web apps and REST APIs for freelance clients and integrate AI models from OpenAI and Anthropic.
+</p>
 
-## How I work
+<p align="center">
+  <img src="./assets/cycle.svg" width="840" alt="How I work. Define goals and scope, design flows and interfaces, build code and APIs, test rules and errors, and document the integration with guides and examples.">
+</p>
 
-What should a customer see when a payment is pending? Can their order move forward? What should an integration expect?
+<p align="center">
+  <img src="./assets/stack.svg" width="840" alt="Product: Figma, Jira, Scrum, Docusaurus. Languages: TypeScript, JavaScript, Python, SQL. Front end: React, Next.js, Tailwind CSS, PWA. Back end: Node.js, REST APIs, PostgreSQL, SQLite. AI and automation: OpenAI API, Claude API, n8n, Playwright. Delivery: Docker, GitHub Actions, Linux, Caddy.">
+</p>
 
-I use questions like these to connect the product rule, the interface, the API response and the acceptance test. The goal is for all four to describe the same behavior.
+<p align="center">Have a feature to build or an integration to fix? <strong>Let’s talk.</strong></p>
 
-## Selected projects
-
-- **[ZappyTool](https://github.com/guilherme-schumann/backend-zappytool)** — Backend for appointment scheduling and payments via WhatsApp, built with TypeScript, Express, Prisma, Zod and PostgreSQL.
-- **Task Manager** — A [React client](https://github.com/guilherme-schumann/task-manager-frontend) connected to a [Node.js API](https://github.com/guilherme-schumann/task-manager-backend) using Express and MongoDB.
-
-## Tools I use
-
-| Area | Technologies |
-| --- | --- |
-| Web | TypeScript, React, Next.js |
-| Backend and data | Node.js, Python, PostgreSQL, SQLite |
-| Integrations | REST APIs, OpenAI API, Claude API |
-| Product and quality | Figma, Jira, Docusaurus, Postman, Playwright |
-
-## Trabalhe comigo
-
-Atendo projetos freelance de engenharia de produto, desenvolvimento web e integração de APIs. [Conte pelo LinkedIn](https://www.linkedin.com/in/guilherme-schumann00/) qual fluxo você quer construir ou melhorar.
+<p align="center">
+  <a href="https://www.linkedin.com/in/guilherme-schumann00/"><img src="./assets/linkedin.svg" height="32" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:gui.rsc45@gmail.com"><img src="./assets/email.svg" height="32" alt="Email"></a>
+</p>
