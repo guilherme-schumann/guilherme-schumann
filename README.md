@@ -1,16 +1,29 @@
-<p align="center">
-  <img src="./assets/header.svg" width="840" alt="Guilherme Schumann, Product Manager, end-to-end delivery.">
-</p>
+<img src="./assets/gs-product-engineer.png" width="100%" alt="Guilherme Schumann — Product Engineer. Payments, integrations and web products.">
 
-<p align="center">
-  <img src="./assets/cycle.svg" width="840" alt="How I work: specification (scope and rules), product design (flows and UI), agile delivery (sprint management), quality (testing with devs) and documentation (public docs).">
-</p>
+I’m a **Product Engineer at B2ML Sistemas**, working with a fintech on a payment gateway for Latin America. I turn business rules into specifications, interface flows, public integration guides and test scenarios.
 
-<p align="center">
-  <img src="./assets/stack.svg" width="840" alt="Product: Scrum, Figma and Docusaurus. Languages: TypeScript, JavaScript, SQL and Shell. Front-end: React, Next.js, Tailwind CSS and PWA. Back-end: Node.js, Hono, PostgreSQL and SQLite. Infrastructure: Docker, Caddy, GitHub Actions and Linux. AI and automation: Claude API, Gemini API, n8n and Playwright.">
-</p>
+I also build web applications and REST APIs for freelance clients. My background in product design and requirements analysis shapes how I approach engineering.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/guilherme-schumann-5a0599168/"><img src="./assets/linkedin.svg" height="28" alt="LinkedIn"></a>&nbsp;
-  <a href="mailto:gui.rsc45@gmail.com"><img src="./assets/email.svg" height="28" alt="Email"></a>
-</p>
+## How I work
+
+What should a customer see when a payment is pending? Can their order move forward? What should an integration expect?
+
+I use questions like these to connect the product rule, the interface, the API response and the acceptance test. The goal is for all four to describe the same behavior.
+
+## Selected projects
+
+- **[ZappyTool](https://github.com/guilherme-schumann/backend-zappytool)** — Backend for appointment scheduling and payments via WhatsApp, built with TypeScript, Express, Prisma, Zod and PostgreSQL.
+- **Task Manager** — A [React client](https://github.com/guilherme-schumann/task-manager-frontend) connected to a [Node.js API](https://github.com/guilherme-schumann/task-manager-backend) using Express and MongoDB.
+
+## Tools I use
+
+| Area | Technologies |
+| --- | --- |
+| Web | TypeScript, React, Next.js |
+| Backend and data | Node.js, Python, PostgreSQL, SQLite |
+| Integrations | REST APIs, OpenAI API, Claude API |
+| Product and quality | Figma, Jira, Docusaurus, Postman, Playwright |
+
+## Trabalhe comigo
+
+Atendo projetos freelance de engenharia de produto, desenvolvimento web e integração de APIs. [Conte pelo LinkedIn](https://www.linkedin.com/in/guilherme-schumann00/) qual fluxo você quer construir ou melhorar.
