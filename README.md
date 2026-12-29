@@ -21,5 +21,5 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/guilherme-schumann00/"><img src="./assets/linkedin.svg" height="32" alt="LinkedIn"></a>&nbsp;
-  <a href="mailto:gui.rsc45@gmail.com"><img src="./assets/email.svg" height="32" alt="Email"></a>
+  <a href="mailto:guischumann.design@gmail.com"><img src="./assets/email.svg" height="32" alt="Email"></a>
 </p>
